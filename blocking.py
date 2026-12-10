@@ -55,5 +55,5 @@ def block(do,SC,T):
     s("L102e-1",at=(-.02,.97),pose="stand",d=1); s("L102e-1",to=(.16,.28),t=3.2,d=1); s("L103-.1",pose="ask"); s("L103e+1",pose="stand"); o("s07i+2",pose="mouth"); o("s07i+7.5",pose="low"); s("L104-.4",d=-1); o("L104e+.4",to=(1.15,.4),t=5,gait=1); o("s07m",off=1)
     s("L104e+1",to=(0,.26),v=110,d=1); s("L105-.25",pose="shout",d=1); b("s07l-.6",dim=1.0,pose="smile",d=-1); a("s07l-.4",d=1,pose="stand"); b("s07m+3.2",dim=.55); b("s07m+4.6",pose="back",dim=.3); b("L107",off=1)
     s("s07m+3",pose="stand",d=-1); s("s07m+3.6",to=(-.18,.24),v=110,d=-1); s("L107-.2",pose="ask"); a("L107e+.5",pose="reach",d=1); s("L109-1.2",pose="give"); s("L109e+2.2",pose="stand",d=1); s("L109e+2.6",to=(.04,.97),t=5); s("L110e",off=1)
-    a("s07p-.9",pose="stand"); a("s07p-.6",to=(-.30,.04),v=110,d=1); a("s07p+1",pose="belt"); a("L112",pose="talk"); a("L114",pose="belt"); a("L115",pose="talk"); a("L116",pose="stand")
+    a("s07p-.9",pose="stand"); a("s07p-.6",to=(-.30,.04),v=110,d=1); a("s07p+1",pose="belt");  a("L116",pose="stand")
     a(DOOR,off=1); b(DOOR,off=1); m(DOOR,at=(-.02,.80),pose="stand",d=1,dim=1.); m("s07t+2.4",to=(.03,.60),t=2.2,d=1)
